@@ -1,0 +1,4 @@
+Passageiro_01,Passageiro_02,True
+Passageiro_02,Passageiro_01,False
+Passageiro_05,Passageiro_01,True
+Passageiro_05,Passageiro_02,False

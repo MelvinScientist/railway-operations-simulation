@@ -1,0 +1,11 @@
+Passageiro_04,Passageiro_22,True
+Passageiro_06,Passageiro_07,False
+Passageiro_07,Passageiro_06,False
+Passageiro_06,Passageiro_03,False
+Passageiro_03,Passageiro_06,True
+Passageiro_11,Passageiro_03,True
+Passageiro_11,Passageiro_19,True
+Passageiro_11,Passageiro_09,False
+Passageiro_03,Passageiro_11,False
+Passageiro_15,Passageiro_18,True
+Passageiro_18,Passageiro_15,True
