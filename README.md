@@ -19,7 +19,24 @@ A Python simulation of railway operations, developed as coursework in Algorithms
 - CSV input and generated output examples
 - Separate modules for program entry point, data structures and operations
 
-## Repository Structure
+## Project Structure
+
+```text
+railway-operations-simulation/
+├── main.py
+├── funcoes.py
+├── tda.py
+├── nome_do_problema.txt
+├── Input/
+│   ├── problema_simples/
+│   └── problema_complexo/
+├── Output/
+│   ├── problema_simples/
+│   └── problema_complexo/
+└── README.md
+```
+
+
 
 | Path | Description |
 |---|---|
