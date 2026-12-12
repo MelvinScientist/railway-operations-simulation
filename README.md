@@ -1,4 +1,3 @@
-Warning: fsr was declared with const; use let for reassignable variables.
 # Railway Operations Simulation
 
 ![Python](https://img.shields.io/badge/Python-7B1113?style=for-the-badge&logo=python&logoColor=white)
